@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "ChoreWheel",
+    "slug": "chorewheel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "chorewheel",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0F14",
+    "splash": {
+      "backgroundColor": "#0B0F14",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chorewheel.app"
+    },
+    "android": {
+      "package": "com.chorewheel.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F14"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ChoreWheel needs photos to upload proof of completed chores.",
+          "cameraPermission": "ChoreWheel uses the camera to take photos of completed chores."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "extra": {
+      "apiUrl": "http://79.143.177.93:4000",
+      "eas": {
+        "projectId": "ad2891de-aeef-4f3d-b9be-70313e886c83"
+      }
+    },
+    "owner": "abubows-organization"
+  }
+}

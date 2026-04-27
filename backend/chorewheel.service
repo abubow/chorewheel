@@ -1,0 +1,24 @@
+[Unit]
+Description=ChoreWheel backend
+After=network.target
+
+[Service]
+Type=simple
+User=chorewheel
+WorkingDirectory=/opt/chorewheel/backend
+EnvironmentFile=/opt/chorewheel/backend/.env
+ExecStart=/usr/bin/node src/index.js
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/chorewheel/backend/data
+
+[Install]
+WantedBy=multi-user.target
